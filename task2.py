@@ -1,6 +1,5 @@
 import math
 
-
 def get_positive_integer():
     """Запрашивает у пользователя положительное целое число с валидацией."""
     while True:
@@ -17,11 +16,9 @@ def get_positive_integer():
         except ValueError:
             print("Ошибка: введено нечисловое значение!")
 
-
 def calculate_factorial(n):
     """Вычисляет факториал с использованием библиотеки math."""
     return math.factorial(n)
-
 
 if __name__ == "__main__":
     number = get_positive_integer()
